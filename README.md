@@ -228,6 +228,7 @@ graph TD
 
 ---
 
-## Lizenz
+## Copyright
 
-Privates Projekt - Noah Rolli
+© 2026 Noah Rolli. Alle Rechte vorbehalten. Der Code ist öffentlich, damit man
+ihn lesen kann. Bitte frag mich, bevor du ihn kopierst, änderst oder verwendest.
